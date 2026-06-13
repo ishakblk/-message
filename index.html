@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sorry Amouna 💖</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    font-family: "Comic Sans MS", cursive;
+  }
+
+  .card {
+    background: rgba(255,255,255,0.85);
+    padding: 25px;
+    border-radius: 25px;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    animation: pop 1s ease;
+  }
+
+  @keyframes pop {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  h2 {
+    color: #e91e63;
+    font-size: 28px;
+  }
+
+  p {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .heart {
+    position: absolute;
+    bottom: -20px;
+    color: #ff4d6d;
+    font-size: 20px;
+    animation: floatUp 6s linear infinite;
+  }
+
+  @keyframes floatUp {
+    0% {
+      transform: translateY(0) scale(1);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-110vh) scale(1.6);
+      opacity: 0;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h2>💖 Sorry Amouna 💖</h2>
+
+  <p>
+    Sweet Amouna,<br><br>
+
+    I'm truly sorry if I hurt you or made you feel upset. It was never my intention, and I feel bad about it. You are an amazing wife, and I value you very much.<br><br>
+
+    Please forgive me for my mistake. I care about our relationship and hope we can put this behind us. Thank you for being such a kind and special person.<br><br>
+
+    I'm really sorry, Amouna. 💖
+  </p>
+</div>
+
+<script>
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "💖";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+  heart.style.fontSize = (15 + Math.random() * 25) + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 6000);
+}
+
+setInterval(createHeart, 250);
+</script>
+
+</body>
+</html>
